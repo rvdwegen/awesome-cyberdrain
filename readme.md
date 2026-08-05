@@ -16,6 +16,7 @@ Made with ☕ / spite-driven development.
 - [Blogs and community content](#blogs-and-community-content)
 - [Builders](#builders)
 - [Community](#community)
+- [Related Awesome Lists](#related-awesome-lists)
 
 ## Products
 
@@ -82,6 +83,12 @@ People who build and maintain CyberDrain products, projects, and community tooli
 ## Community
 
 - [CyberDrain on GitHub](https://github.com/CyberDrain) - Official GitHub organization.
+
+## Related Awesome Lists
+
+- [Awesome MSP](https://github.com/guardzcom/awesome-msp) - Curated tools, platforms, products, and resources for managed service providers.
+- [Awesome Intune](https://github.com/kbaker827/awesome-intune) - Curated Microsoft Intune resources, tools, and scripts.
+- [Awesome Microsoft 365](https://github.com/fmorrison42/Awesome-Microsoft365) - Links, tools, and tips for navigating and administering Microsoft 365.
 
 ## Contributing
 
