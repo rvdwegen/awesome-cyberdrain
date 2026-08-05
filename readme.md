@@ -6,8 +6,6 @@ CyberDrain builds open-source tools and community initiatives for managed servic
 
 Made with ☕ / spite-driven development.
 
-![CIPP](https://img.shields.io/badge/CIPP-Partner%20Portal-2563eb?style=flat-square) ![Check](https://img.shields.io/badge/Check-Phishing%20Protection-dc2626?style=flat-square) ![COW](https://img.shields.io/badge/COW-Only%20Warranties-ca8a04?style=flat-square)
-
 ## Contents
 
 - [Products](#products)
