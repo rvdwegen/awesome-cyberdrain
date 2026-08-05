@@ -1,0 +1,14 @@
+---
+description: Awesome CyberDrain list editing rules
+alwaysApply: true
+---
+
+# Awesome list edits
+
+Follow `AGENTS.md`. Workflow is only:
+
+1. **Required details** — `- [Name](url) - Description.` at the bottom of an existing `readme.md` section; description uppercase start, period end, no marketing, do not repeat the item name at the start.
+2. **Duplicates** — No duplicate URLs anywhere in `readme.md` (badges count).
+3. **Lint** — Run `npx --yes awesome-lint` and fix failures.
+
+Stop and ask the human if details are missing, the URL is already listed, or lint fails.

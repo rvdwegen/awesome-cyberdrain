@@ -28,6 +28,10 @@ You'll need a [GitHub account](https://github.com/join)!
 - The pull request should have a useful title and include a link to the item and why it should be included.
 - New categories or improvements to the existing categorization are welcome.
 
+## AI-assisted contributions
+
+Agents should follow [`AGENTS.md`](AGENTS.md). For chat UIs, use [`prompts/add-entry.md`](prompts/add-entry.md). Workflow: required entry details, check for duplicate URLs, then run `npx --yes awesome-lint`. A human still reviews and opens the pull request.
+
 ## Updating your Pull Request
 
 Sometimes a maintainer will ask you to edit your Pull Request before it is included. This is normally due to spelling errors or because your PR didn't match the guidelines.

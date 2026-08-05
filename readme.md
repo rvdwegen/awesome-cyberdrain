@@ -93,4 +93,4 @@ People who build and maintain CyberDrain products, projects, and community tooli
 
 ## Contributing
 
-Contributions welcome! Please read the [contribution guidelines](contributing.md) first.
+Contributions welcome! Please read the [contribution guidelines](contributing.md) first. AI helpers: [`AGENTS.md`](AGENTS.md).
