@@ -50,6 +50,7 @@ Related open-source tools from the CyberDrain ecosystem:
 ## Documentation & Learning
 
 - [CIPP Documentation](https://docs.cipp.app) - Official documentation for installing, configuring, and using CIPP.
+- [CIPP Resources](https://resources.cipp.app) - Curated resources for CIPP by CyberDrain.
 - [Check Documentation](https://docs.check.app) - Official documentation for the Check phishing-protection browser extension.
 - [COW Documentation](https://docs.cow.tech) - Official documentation for CyberDrain Only Warranties.
 - [CIPP Standards](https://standards.cipp.app) - Browsable library of standards for CIPP by CyberDrain.
