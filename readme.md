@@ -29,7 +29,6 @@ Made with ☕ / spite-driven development.
 - [CIPP](https://github.com/CyberDrain/CIPP) - Monorepo for the CyberDrain Improved Partner Portal (frontend, backend, and containerized deployment).
 - [Craft](https://github.com/CyberDrain/Craft) - Runtime for CyberDrain apps, functions, and tasks used by CIPP.
 - [Check](https://github.com/CyberDrain/Check) - Open-source browser extension for Microsoft 365 phishing detection and blocking.
-- [DNSHealth](https://github.com/CyberDrain/DNSHealth) - DNS health check module used with CIPP.
 
 ## Community Projects
 
@@ -45,6 +44,7 @@ Related open-source tools from the CyberDrain ecosystem:
 - [Tenant Lens](https://tenantlens.com) - Reverse Microsoft 365 tenant lookup tool by Roel van der Wegen.
 - [RunAsUser](https://github.com/KelvinTegelaar/RunAsUser) - Impersonate the logged-on user while running PowerShell as SYSTEM.
 - [AutotaskAPI](https://github.com/KelvinTegelaar/AutotaskAPI) - PowerShell wrapper for the Autotask REST API.
+- [DNSHealth](https://github.com/CyberDrain/DNSHealth) - DNS health check module used with CIPP.
 
 
 ## Documentation & Learning
