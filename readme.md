@@ -11,6 +11,7 @@ Made with ☕ / spite-driven development.
 - [Products](#products)
 - [Official Projects](#official-projects)
 - [Community Projects](#community-projects)
+- [Community libraries](#community-libraries)
 - [Tools & Scripts](#tools--scripts)
 - [Documentation & Learning](#documentation--learning)
 - [Blogs and community content](#blogs-and-community-content)
@@ -35,6 +36,10 @@ Made with ☕ / spite-driven development.
 - [n8n-nodes-cipp](https://github.com/davejlong/n8n-nodes-cipp) - n8n community node for the CIPP API.
 - [cipp-mcp](https://github.com/wyre-technology/cipp-mcp) - MCP server for CIPP multi-tenant management, users, security, and standards.
 - [CIPP-MCP](https://github.com/davebirr/CIPP-MCP) - Alternative MCP server integration for CIPP.
+
+## Community libraries
+
+- [Techary's Custom Tests](https://github.com/Techary/Custom-Tests) - Custom tests for CIPP.
 
 ## Tools & Scripts
 
