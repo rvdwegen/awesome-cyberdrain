@@ -39,7 +39,11 @@ Made with ☕ / spite-driven development.
 
 ## Community libraries
 
-- [Techary's Custom Tests](https://github.com/Techary/Custom-Tests) - Custom tests for CIPP.
+- [Techary's Custom Tests](https://github.com/Techary/Custom-Tests) - Custom tests for CIPP by Techary.
+- [Bezalu's Template Library](https://github.com/BezaluLLC/CIPP-Templates) - Community CIPP templates by Bezalu.
+- [dosLL's Template Library](https://github.com/dosLL/LLCIPP-TemplateLibrary) - Community CIPP template library by dosLL.
+- [appliedi's Template library](https://github.com/appliedi/cipp-cis-templates) - CIS Benchmark templates and coverage mappings for CIPP, starting with Microsoft 365 Foundations v7.0.0 by appliedi.
+- [Revenge Technologies Template Library](https://github.com/Revenge-Technologies/CIPP-Standards-Templates) - Community standards templates for CIPP by Revenge Technologies.
 
 ## Tools & Scripts
 
