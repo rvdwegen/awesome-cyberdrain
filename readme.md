@@ -69,6 +69,7 @@ Related open-source tools from the CyberDrain ecosystem:
 - [vdwegen.app](https://blog.vdwegen.app) - PowerShell and Microsoft 365 blog by Roel van der Wegen.
 - [Luke Steward](https://blog.lukesteward.co.uk) - Microsoft 365, Copilot, and CIPP integration articles.
 - [Renada Solutions](https://www.youtube.com/@RenadaSolutions) - YouTube channel with CIPP tutorials and MSP tooling walkthroughs.
+- [Sip & CIPP: HaloPSA automation](https://www.youtube.com/watch?v=YiRq73Gsw1E) - Community walkthrough of HaloPSA integration and automation with CIPP for password resets, onboarding, offboarding, and related ticket workflows.
 
 ## Related Awesome Lists
 
