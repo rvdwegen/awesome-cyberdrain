@@ -63,6 +63,7 @@ Related open-source tools from the CyberDrain ecosystem:
 - [Check Documentation](https://docs.check.app) - Official documentation for the Check phishing-protection browser extension.
 - [COW Documentation](https://docs.cow.tech) - Official documentation for CyberDrain Only Warranties.
 - [CIPP Standards](https://standards.cipp.app) - Browsable library of standards for CIPP by CyberDrain.
+- [PIM & CIPP](https://calciumsulfat.dev/notes/pim-and-cipp) - Community guide to securing CIPP access with Entra PIM for Groups, custom roles, activation policies, and least-privilege GDAP workflows.
 
 ## Blogs and community content
 
