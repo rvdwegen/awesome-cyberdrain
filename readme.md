@@ -45,6 +45,7 @@ Made with ☕ / spite-driven development.
 - [appliedi's Template library](https://github.com/appliedi/cipp-cis-templates) - CIS Benchmark templates and coverage mappings for CIPP, starting with Microsoft 365 Foundations v7.0.0 by appliedi.
 - [Revenge Technologies Template Library](https://github.com/Revenge-Technologies/CIPP-Standards-Templates) - Community standards templates for CIPP by Revenge Technologies.
 - [Uniwan's Custom Scripts](https://github.com/uniwan-git/cipp-customs-scripts) - Custom CIPP scripts by Uniwan, including SMS and Voice MFA retirement readiness checks.
+- [Techary's CIPP Baselines](https://github.com/Techary/cipp-baselines) - Community CIPP baseline templates by Techary for Entra, Exchange Online, Defender for Office 365, Teams, Copilot, and tenant foundation settings.
 
 ## Tools & Scripts
 
